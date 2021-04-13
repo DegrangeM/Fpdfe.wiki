@@ -8,7 +8,7 @@ Voici un petit tutoriel pour vous guider dans la réalisation pas à pas d'un do
 1. Faites clic droit sur votre zone de texte, et choisissez `Propriété du contrôle`.
 1. Dans la propriété `Nom`, indiquez ce sur quoi porte votre champs, par exemple `Ville de naissance` ou `Quelle est votre ville de naissance ?`. C'est ce texte qui servira de nom de colonne dans votre fichier tableur exporté.
 1. Vous pouvez si vous le souhaitez modifier l'option `Type de texte` en `Multi-ligne` si vous souhaitez que l'on puisse saisir plusieurs lignes de texte.
-1. Dans le menu `Fichier`, sélectionnez `Exporter vers` puis `Exporter au format pdf` afin d'obtenir votre fichier pdf
+1. Dans le menu `Fichier`, sélectionnez `Exporter vers` puis `Exporter au format pdf` afin d'obtenir votre fichier pdf<br>
    _Astuce : Vous avez aussi la possibilité de tester vos formulaires directement dans libreoffice en désactivant le mode conception via le menu `Formulaire`_
 
 
