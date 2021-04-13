@@ -8,7 +8,7 @@ Voici un petit tutoriel pour vous guider dans la réalisation pas à pas d'un do
 1. Faites clic droit sur votre zone de texte, et choisissez `Propriété du contrôle`.
 1. Dans la propriété `Nom`, indiquez ce sur quoi porte votre champs, par exemple `Ville de naissance` ou `Quelle est votre ville de naissance ?`. C'est ce texte qui servira de nom de colonne dans votre fichier tableur exporté.
 1. Vous pouvez si vous le souhaitez modifier l'option `Type de texte` en `Multi-ligne` si vous souhaitez que l'on puisse saisir plusieurs lignes de texte.
-1. Pour tester votre formulaire, vous devrez désactiver le mode conception en passant par le menu `Formulaire`.
+1. Dans le menu `Fichier`, sélectionnez `Exporter vers` puis `Exporter au format pdf` afin d'obtenir votre fichier pdf
 
 Votre document est prêt, vous pouvez ajouter d'autres zones de textes ou d'autres types de contrôle selon vos besoin.
 
