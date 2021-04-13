@@ -9,6 +9,8 @@ Voici un petit tutoriel pour vous guider dans la réalisation pas à pas d'un do
 1. Dans la propriété `Nom`, indiquez ce sur quoi porte votre champs, par exemple `Ville de naissance` ou `Quelle est votre ville de naissance ?`. C'est ce texte qui servira de nom de colonne dans votre fichier tableur exporté.
 1. Vous pouvez si vous le souhaitez modifier l'option `Type de texte` en `Multi-ligne` si vous souhaitez que l'on puisse saisir plusieurs lignes de texte.
 1. Dans le menu `Fichier`, sélectionnez `Exporter vers` puis `Exporter au format pdf` afin d'obtenir votre fichier pdf
+   _Astuce : Vous avez aussi la possibilité de tester vos formulaires directement dans libreoffice en désactivant le mode conception via le menu `Formulaire`_
+
 
 Votre document est prêt, vous pouvez ajouter d'autres zones de textes ou d'autres types de contrôle selon vos besoin.
 
@@ -16,7 +18,7 @@ Votre document est prêt, vous pouvez ajouter d'autres zones de textes ou d'autr
 
 Pour aller plus loin, voici d'autres explications sur l'ajout d'une zone de liste et d'une case à cocher.
 
-1. Réactivez le mode conception, puis ajoutez une `Zone de liste` via le menu `Formulaire`.<br>
+1. Ajoutez une `Zone de liste` via le menu `Formulaire`.<br>
    _Remarque : si une fenêtre s'ouvre juste après la création de la zone de liste, vous pouvez appuyer sur le bouton annuler_
 1. Faites clic droit sur votre zone de liste, et choisissez `Propriété du contrôle`.
 1. Remplissez la propriété `Nom`, par exemple `Classe`. C'est ce texte qui servira de nom de colonne dans votre fichier tableur exporté.
