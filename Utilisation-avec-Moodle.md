@@ -35,6 +35,6 @@ Pour plus de simplicité, vous pouvez intégrer Fpdfe dans moodle sous la forme 
 
 L'application Fpdfe est désormais disponible directement sur votre cours moodle !
 
-<img src="https://user-images.githubusercontent.com/53106394/114239236-1a3ffa80-9986-11eb-95c9-44a75e374b98.png" width="500" />
+<img src="https://user-images.githubusercontent.com/53106394/114526969-c2381b00-9c47-11eb-99be-d026cc631f3e.png" width="500" />
 
 
