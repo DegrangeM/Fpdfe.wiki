@@ -43,9 +43,12 @@ Pour aller plus loin, voici d'autres explications sur l'ajout de boutons radios.
 1. Ajoutez un `Bouton radio` via le menu `Formulaire`.
 1. Faites clic droit sur votre zone de liste, et choisissez `Propriété du contrôle`.
 1. Remplissez la propriété `Nom du groupe`, par exemple `Mention`. C'est ce texte qui servira de nom de colonne dans votre fichier tableur exporté.
-1. Remplissez la propriété `Étiquette` par exemple `Assez bien`.
+1. Reportez le nom du groupe dans le champs nom.
+1. Remplissez la propriété `Étiquette` par exemple `Assez bien` (ou laissez vide pour écrire manuellement le texte à côté).
 1. Copiez coller le bouton radio, et modifiez la propriété `Étiquette` du nouveau contrôle en `Bien`.
 1. Copiez coller le bouton radio, et modifiez la propriété `Étiquette` du nouveau contrôle en `Très Bien`.
 1. Redimensionnez la largeur des boutons radios si besoin.
+
+Remarque : lors de l'export, seul le numéro du bouton choisi sera retourné (1, 2, 3, etc.).
 
 
